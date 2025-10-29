@@ -38,6 +38,9 @@
 |MSCI USA NR USD|ZDHK000003|
 |MSCI WI NR USD|ZDHK000001|
 
+### 📊최종 변환 데이터
+<img width="1138" height="567" alt="image" src="https://github.com/user-attachments/assets/bc71cd2d-08c2-4678-80bb-136cd389f26a" />
+
 ## 🏆 장점
 
 ✅ 시트 자동 인식 및 필터링
@@ -49,7 +52,4 @@
 📈 BM 코드 자동 매핑
 
 💾 엑셀 자동 저장 및 백업
-
-### 📊최종 변환 데이터
-<img width="1138" height="567" alt="image" src="https://github.com/user-attachments/assets/bc71cd2d-08c2-4678-80bb-136cd389f26a" />
 
